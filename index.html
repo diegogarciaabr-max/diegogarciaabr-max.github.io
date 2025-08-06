@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebListoVE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: #f4f3ff;
+      color: #2e2e2e;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 10%;
+      gap: 60px;
+      scroll-behavior: smooth;
+      transition: all 0.6s ease-in-out;
+    }
+
+    section:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .text-content {
+      flex: 1;
+      animation: fadeIn 1.4s ease forwards;
+    }
+
+    .image-content {
+      flex: 1;
+      animation: fadeIn 1.4s ease forwards;
+    }
+
+    h1, h2 {
+      font-size: 2.5rem;
+      color: #4b3eff;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+      font-size: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 0 20px;
+      background: #ffffff;
+    }
+
+    .logo img {
+      width: 180px;
+      height: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      font-size: 1rem;
+      color: #999;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">
+    <img src="images/Logo.png" alt="Logo WebListoVe">
+  </div>
+
+  <section>
+    <div class="text-content">
+      <h2>¿Qué es WebListo?</h2>
+      <p>WebListo es un modelo de negocio digital innovador que ofrece páginas web profesionales de forma directa, orientado a emprendedores, negocios locales y profesionales independientes que aún no tienen presencia web. Nos apoyamos en estrategias efectivas de ventas como llamadas en frío, utilizando bases de datos segmentadas extraídas directamente desde Google Maps con herramientas especializadas.</p>
+      <p>La idea nace de la necesidad latente de digitalización en negocios locales de países en vías de desarrollo, donde la mayoría aún no tiene sitio web. Este proyecto se apoya en mi experiencia previa en ventas, sistemas de seguimiento en Excel y un modelo financiero de bajo riesgo y alta rotación.</p>
+    </div>
+    <div class="image-content">
+      <img src="images/Sección de Introducción.png" alt="Introducción">
+    </div>
+  </section>
+
+  <section>
+    <div class="text-content">
+      <h2>Modelo de negocio</h2>
+      <ul>
+        <li><b>Producto:</b> Páginas web diseñadas profesionalmente.</li>
+        <li><b>Precio de venta:</b> $70 USD el primer año / $45 USD a partir del segundo año (renovación).</li>
+        <li><b>Costo de producción por web:</b> Aproximadamente $20 USD (hosting + leads + reserva + pérdida por tasa cambiaria).</li>
+        <li><b>Hosting:</b> Plan Business (48 meses, panel único para hasta 50 sitios).</li>
+        <li><b>Dominio:</b> $11 USD por sitio, pagado solo cuando el cliente ya haya realizado el pago.</li>
+        <li><b>Método de cobro:</b> Principalmente BCV (Bolívares), USD y USDT.</li>
+      </ul>
+    </div>
+    <div class="image-content">
+      <img src="images/Modelo de negocio.png" alt="Modelo de negocio">
+    </div>
+  </section>
+
+  <section>
+    <div class="text-content">
+      <h2>Propuesta al inversor</h2>
+      <ul>
+        <li><b>Inversión solicitada:</b> $231.79 USD</li>
+        <li><b>Rol del inversor:</b> No operativo, sin necesidad de gestión ni participación activa.</li>
+        <li><b>Retorno garantizado:</b> Prioridad de devolución del capital una vez se logren las primeras 5-6 ventas.</li>
+        <li><b>Plazo de retorno estimado:</b> 1-2 meses máx.</li>
+        <li><b>Beneficio adicional:</b> 15% de la ganancia esperada del negocio por un lote de 50 páginas, pagado en un plazo estimado de 3 meses, mucho antes de que se hayan vendido las 50 paginas.</li>
+      </ul>
+      <p><b>Ejemplo:</b> Invierte $231.79 USD → Recupera $231.79 USD (capital) + participación equivalente al 15% de la ganancia total antes de la venta del lote.</p>
+      <p><b>Nota:</b> Este beneficio será pagado en USDT atreves de BINANCE.</p>
+    </div>
+    <div class="image-content">
+      <img src="images/Propuesta al inversor.png" alt="Propuesta al inversor">
+    </div>
+  </section>
+
+  <section>
+    <div class="text-content">
+      <h2>Seguridad y Transparencia</h2>
+      <p>El negocio parte de una necesidad real y creciente: la digitalización de emprendimientos. A esto se suma:</p>
+      <ul>
+        <li><b>Sistema de control en Excel:</b> Seguimiento de ventas, gastos, clientes y metas.</li>
+        <li><b>Dashboard de control:</b> Reportes actualizados para el inversor, hasta que finalice el compromiso.</li>
+        <li><b>Verificación de sitios activos:</b> A través del panel centralizado del proveedor.</li>
+        <li><b>Estrategia de crecimiento documentada.</b></li>
+      </ul>
+    </div>
+    <div class="image-content">
+      <img src="images/Por qué es una inversión segura.png" alt="Inversión segura">
+    </div>
+  </section>
+
+  <section>
+    <div class="text-content">
+      <h2>Plan de retorno</h2>
+      <p>Este modelo garantiza la devolución prioritaria y rápida de capital + beneficio, incluso antes de vender el 30% del lote total.</p>
+      <ul>
+        <li><b>Total devuelto al inversor:</b> $605 (<b>inversión + 15% de ganancia</b>)</li>
+        <li><b>Número de páginas necesarias para cumplir el compromiso:</b> 13</li>
+      </ul>
+      <p>WebListo es una oportunidad rentable, de bajo riesgo y con gran potencial de escalabilidad. Con una inversión mínima y sin preocupaciones operativas, el inversor puede obtener retorno rápido y beneficio neto</p>
+      <p>El secreto está en que todo el sistema ya está diseñado y ejecutado por alguien con experiencia en venta directa, armado de procesos y enfoque en resultados. Tu dinero trabaja mientras yo hago todo el trabajo.</p>
+      <p><b>"Lo único que falta es tu impulso inicial para encender la máquina."</b></p>
+    </div>
+    <div class="image-content">
+      <img src="images/Plan de retorno.png" alt="Plan de retorno">
+    </div>
+  </section>
+
+  <footer>
+    WebListoVE &copy; 2025
+  </footer>
+</body>
+</html>
